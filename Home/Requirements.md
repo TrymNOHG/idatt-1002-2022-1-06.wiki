@@ -1,0 +1,7 @@
+- [Domain model](https://github.com/Leonhest/HandballOrg_App/wiki/Domain-model)
+- [Sequence diagrams](https://github.com/Leonhest/HandballOrg_App/wiki/Sequence-Diagrams)
+- [Use-Case diagrams](https://github.com/Leonhest/HandballOrg_App/wiki/Use-Case-Diagrams)
+- [Tests](https://github.com/Leonhest/HandballOrg_App/wiki/Tests)
+- [Wireframes](https://github.com/Leonhest/HandballOrg_App/wiki/Wireframes)
+- [Universal design](https://github.com/Leonhest/HandballOrg_App/wiki/Universal-Design)
+- [Personas](https://github.com/Leonhest/HandballOrg_App/wiki/Personas)
